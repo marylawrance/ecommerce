@@ -1,0 +1,28 @@
+@import 'tailwindcss/base';
+@import 'tailwindcss/components';
+@import 'tailwindcss/utilities';
+
+/* Tailwind Theme Override */
+@layer base {
+  :root {
+    --color-maroon: #800000;
+    --color-maroon-dark: #600000;
+    --color-maroon-light: #a00000;
+
+    --font-sans: 'Instrument Sans', ui-sans-serif, system-ui, sans-serif,
+        'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji';
+  }
+
+  body {
+    font-family: var(--font-sans);
+  }
+}
+
+/* Optional: Add custom utilities if needed */
+@layer utilities {
+  .text-maroon { color: var(--color-maroon) !important; }
+  .bg-maroon { background-color: var(--color-maroon) !important; }
+  .border-maroon { border-color: var(--color-maroon) !important; }
+  .hover\:bg-maroon-dark:hover { background-color: var(--color-maroon-dark) !important; }
+  .hover\:text-maroon-light:hover { color: var(--color-maroon-light) !important; }
+}
