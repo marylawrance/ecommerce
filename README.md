@@ -1,3 +1,4 @@
+### HEAD
  🚀 Features
 
 ### Core E-commerce Functionality
@@ -79,3 +80,6 @@
 Admin password
 email:admin@emfshop.com
 password:password
+=======
+# ecommerce
+>>>>>>> 1bd86b8c8c171404f8f4f0c533d737ac11db92f1
